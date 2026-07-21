@@ -1,23 +1,30 @@
-# Olá, eu sou [Marco]
+# Hi, I'm [Marco]
 
-Sou um graduando em Engenharia da Computação na Faculdade Federal de Goiás, com ampla experiência no mercado. Sou excepcional no que faço.
+I am a Computer Engineering undergraduate at the Federal University of Goiás, with extensive experience in the field. I excel at what I do.
 
-## Habilidades
+## Skills
 
-- **Linguagens de Programação**: Sou proficiente em .NET, React Native, React, Next, Flutter Typescript, Python e outras por ai, mexo com qualquer coisa.
-  
-- **Teste de Software com Cypress**: Tenho experiência em automação de testes de software utilizando o framework Cypress, garantindo a qualidade e confiabilidade dos projetos em que trabalho.
+- **Languages & Frameworks**: C#, .NET (ASP.NET MVC, Framework 4.6.1, Core 6+, Entity 
+Framework, Identity, OpenIddict, OAuth 2.0, OIDC), React.js (Hooks, Redux, Zod), React Native, 
+Next.js, TypeScript, Tailwind, HTML5, and CSS. 
+- **Databases & ORMs**: SQL Server, PostgreSQL, MongoDB. 
+- **Cloud, DevOps & Networking**: Azure, Docker, CI/CD, GitHub Actions, Apache Kafka, Nginx (Reverse Proxy), 
+Network Architecture (TCP/IP, DNS) 
+- **Architecture & Methodologies**: SOLID Principles, Microservices Architecture, MVC, Clean Architecture, 
+Repository Pattern, Scrum 
+- **Languages**: English (C2 - Fluent), Portuguese (Native) 
 
-## Projetos
+## Projects
 
-- [beat Maker]: Um drum pad, onde o usuário poderá importar sons e manipula - lós de diversas formas. Nele também haverá um editor de sons(frequência, timbre e etc.) para que o usuário possa criar seus drums na plataforma, Muito em breve esterei disponibilizando o link e vídeos do funcionamento. Mas qual seria o real motivo de criar algo assim ? Não preciso ter motivo e não tenho motivo, só to programando e me divertindo mesmo.
+- Authorization and authentication server: https://github.com/MarcoBailer/shark-lock [PRIVATE FOR NOW, I WILL MAKE IT PUBLIC ONCE IT'S 100%] - Implements OAuth 2.1 protocol, using .NET 9, Entity Framework, OpenIddict.
+- Nutrition api: https://github.com/MarcoBailer/nutra-api [PRIVATE FOR NOW, I WILL MAKE IT PUBLIC ONCE IT'S 100%]
+- My website: https://github.com/MarcoBailer/web-curriculo [PRIVATE FOR NOW, I WILL MAKE IT PUBLIC ONCE IT'S 100%]
+- Front end made in Next. For the Nutra api: https://github.com/MarcoBailer/nutra-frontend
+- A voice cloner made in python: https://github.com/MarcoBailer/text_voice_api [PRIVATE FOR NOW, I WILL MAKE IT PUBLIC ONCE IT'S 100%]
+- Front end for the voice cloner: https://github.com/MarcoBailer/voice-synth-frontend
 
-- [Nutri box]: Uma ferramenta nutrucional mobile com dieta personalizada, rastreamento de alimentos, análise nutricional, lembretes e notificações, receitas saudáveis, acompanhamento e progresso, conteúdo educativo, integração com profissionais da saúde. Projeto está em desenvolvimente e em breve ficará disponível para teste.
-
-- [Hablar]: Uma ferramenta para ajudar as pessoas aprenderem a se comunicar em outros idiomas de forma prática, utilizando comunicação em tempo real. 
-  
-## Contato
+## Contact
 
 - LinkedIn: ([https://www.linkedin.com/meu-perfil](https://www.linkedin.com/in/marco-willian-bailer-811977218/))
 
-# Só sei que nada sei.
+# I may not know how to do it yet, but I know how to dig around

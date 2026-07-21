@@ -18,7 +18,7 @@ Repository Pattern, Scrum
 
 - Authorization and authentication server: https://github.com/MarcoBailer/shark-lock [PRIVATE FOR NOW, I WILL MAKE IT PUBLIC ONCE IT'S 100%] - Implements OAuth 2.1 protocol, using .NET 9, Entity Framework, OpenIddict.
 - Nutrition api: https://github.com/MarcoBailer/nutra-api [PRIVATE FOR NOW, I WILL MAKE IT PUBLIC ONCE IT'S 100%]
-- My website: https://github.com/MarcoBailer/web-curriculo [PRIVATE FOR NOW, I WILL MAKE IT PUBLIC ONCE IT'S 100%]
+- My website: https://github.com/MarcoBailer/web-curriculo
 - Front end made in Next. For the Nutra api: https://github.com/MarcoBailer/nutra-frontend
 - A voice cloner made in python: https://github.com/MarcoBailer/text_voice_api [PRIVATE FOR NOW, I WILL MAKE IT PUBLIC ONCE IT'S 100%]
 - Front end for the voice cloner: https://github.com/MarcoBailer/voice-synth-frontend

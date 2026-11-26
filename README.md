@@ -99,6 +99,8 @@ These are independent services, not a monolith split into pieces — each one ru
                     └───────────────────────────┘
 ```
 
+**ALL CURRENTLY OFF**
+
 ### 🔐 [sharklock](https://github.com/MarcoBailer/shark-lock)
 Multi-tenant identity server — OAuth 2.0 / OIDC, social login per customer, 2FA, audit trail, admin panel. The auth layer every other project here trusts instead of reimplementing.
 `.NET 9` `OpenIddict` `PostgreSQL` `Blazor`
